@@ -3,7 +3,7 @@
 Webanwendung zur Verwaltung von Benutzern.
 
 ## Tech Stack
-TypeScript · Vite · [React, falls zutreffend]
+TypeScript · Vite · React
 
 ## Funktionen
 - Benutzerübersicht
@@ -13,4 +13,3 @@ TypeScript · Vite · [React, falls zutreffend]
 npm install
 npm run dev
 
-Hinweis: Alle Daten in der Demo sind Testdaten.
